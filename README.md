@@ -1,5 +1,9 @@
 # 🛡️ DocuMind — Enterprise Retrieval-Augmented Document Intelligence Assistant
 
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Interactive_App-Streamlit_Cloud-1E3A8A?style=for-the-badge&logo=streamlit&logoColor=white)](https://documind-rag-assist.streamlit.app)
+
+> **🌐 Live Cloud Deployment:** **[https://documind-rag-assist.streamlit.app](https://documind-rag-assist.streamlit.app)**
+
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Microservice-009688?style=flat-square&logo=fastapi&logoColor=white)](api.py)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Command_Center-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](app.py)
