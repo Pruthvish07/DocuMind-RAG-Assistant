@@ -1,9 +1,38 @@
+# Core & Utilities
 numpy>=1.24.0
 pandas>=2.0.0
 scikit-learn>=1.3.0
-xgboost>=2.0.0
-shap>=0.44.0
-matplotlib>=3.7.0
-seaborn>=0.12.0
-streamlit>=1.30.0
+psutil>=5.9.0
 joblib>=1.3.0
+
+# Document Ingestion & Chunking
+pypdf>=4.0.0
+pymupdf>=1.24.0
+langchain-text-splitters>=0.3.0
+reportlab>=4.1.0
+
+# Hybrid Retrieval (Dense FAISS + Sparse BM25)
+faiss-cpu>=1.8.0
+rank-bm25>=0.2.2
+sentence-transformers>=2.7.0
+torch>=2.2.0
+
+# LLM Synthesis (Google Gemini API + Optional Fallback)
+langchain-core>=0.3.0
+langchain-google-genai>=2.0.0
+
+# API Microservice & Interactive UI
+fastapi>=0.111.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+pydantic>=2.7.0
+streamlit>=1.35.0
+
+# Visualization & Evaluation
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.20.0
+
+# Testing
+pytest>=8.0.0
+httpx>=0.27.0

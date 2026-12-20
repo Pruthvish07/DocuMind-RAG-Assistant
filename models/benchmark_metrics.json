@@ -1,0 +1,357 @@
+{
+  "generated_at_utc": "2026-12-04T18:01:38.997581+00:00",
+  "embedding_backend": "sentence-transformers:BAAI/bge-small-en-v1.5",
+  "indexed_documents": 3,
+  "indexed_chunks": 24,
+  "config": {
+    "top_k": 3,
+    "min_relevance": 0.42,
+    "alpha_dense": 0.6
+  },
+  "summary": {
+    "precision_at_3": 0.6389,
+    "doc_precision_at_3": 0.8333,
+    "recall_at_3": 0.8125,
+    "precision_at_5": 0.4167,
+    "recall_at_5": 0.8819,
+    "hit_rate_at_3": 1.0,
+    "hit_rate_at_5": 1.0,
+    "mrr": 0.9583,
+    "mean_latency_ms": 52.69,
+    "p95_latency_ms": 100.89,
+    "sla_under_5s_pass": true,
+    "citation_grounding_rate": 1.0,
+    "answer_fact_coverage_rate": 1.0,
+    "out_of_scope_rejection_rate": 1.0,
+    "false_refusal_rate": 0.0,
+    "in_scope_cases": 12,
+    "out_of_scope_cases": 6,
+    "total_cases": 18
+  },
+  "retriever_comparison": {
+    "dense": {
+      "mode": "dense",
+      "num_queries": 12,
+      "mrr": 0.9583,
+      "mean_retrieval_ms": 24.05,
+      "p95_retrieval_ms": 26.61,
+      "precision_at_3": 0.6389,
+      "doc_precision_at_3": 0.8889,
+      "recall_at_3": 0.8125,
+      "hit_rate_at_3": 1.0,
+      "precision_at_5": 0.4167,
+      "doc_precision_at_5": 0.75,
+      "recall_at_5": 0.8819,
+      "hit_rate_at_5": 1.0
+    },
+    "bm25": {
+      "mode": "bm25",
+      "num_queries": 12,
+      "mrr": 1.0,
+      "mean_retrieval_ms": 23.91,
+      "p95_retrieval_ms": 25.77,
+      "precision_at_3": 0.6667,
+      "doc_precision_at_3": 0.8056,
+      "recall_at_3": 0.8542,
+      "hit_rate_at_3": 1.0,
+      "precision_at_5": 0.4167,
+      "doc_precision_at_5": 0.7,
+      "recall_at_5": 0.8958,
+      "hit_rate_at_5": 1.0
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "num_queries": 12,
+      "mrr": 0.9583,
+      "mean_retrieval_ms": 24.05,
+      "p95_retrieval_ms": 26.55,
+      "precision_at_3": 0.6389,
+      "doc_precision_at_3": 0.8333,
+      "recall_at_3": 0.8125,
+      "hit_rate_at_3": 1.0,
+      "precision_at_5": 0.4167,
+      "doc_precision_at_5": 0.7667,
+      "recall_at_5": 0.8819,
+      "hit_rate_at_5": 1.0
+    }
+  },
+  "per_case_results": [
+    {
+      "case_id": "MSA-01",
+      "category": "SLA & Uptime",
+      "in_scope": true,
+      "query": "What is the guaranteed monthly uptime percentage and Severity 1 response time in the MSA?",
+      "expected_doc": "Enterprise_Master_Services_Agreement.pdf",
+      "expected_pages": [
+        1
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.7099,
+      "total_ms": 505.17,
+      "top_citation": "[Enterprise_Master_Services_Agreement.pdf | Page 1 | Score 0.71]",
+      "passed": true
+    },
+    {
+      "case_id": "MSA-02",
+      "category": "Commercial Terms",
+      "in_scope": true,
+      "query": "What are the invoice payment terms, late fee interest rate, and renewal price cap?",
+      "expected_doc": "Enterprise_Master_Services_Agreement.pdf",
+      "expected_pages": [
+        2
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.8185,
+      "total_ms": 24.05,
+      "top_citation": "[Enterprise_Master_Services_Agreement.pdf | Page 2 | Score 0.82]",
+      "passed": true
+    },
+    {
+      "case_id": "MSA-03",
+      "category": "IP & Data Ownership",
+      "in_scope": true,
+      "query": "Can the provider use Client Data to train shared foundation models?",
+      "expected_doc": "Enterprise_Master_Services_Agreement.pdf",
+      "expected_pages": [
+        2
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.6343,
+      "total_ms": 22.89,
+      "top_citation": "[AI_Governance_Compliance_Policy.pdf | Page 2 | Score 0.63]",
+      "passed": true
+    },
+    {
+      "case_id": "MSA-04",
+      "category": "Liability & Breach",
+      "in_scope": true,
+      "query": "What is the security breach notification deadline and the general liability cap?",
+      "expected_doc": "Enterprise_Master_Services_Agreement.pdf",
+      "expected_pages": [
+        3
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.8394,
+      "total_ms": 23.61,
+      "top_citation": "[Enterprise_Master_Services_Agreement.pdf | Page 3 | Score 0.84]",
+      "passed": true
+    },
+    {
+      "case_id": "MSA-05",
+      "category": "Termination & Law",
+      "in_scope": true,
+      "query": "What is the cure period for material breach and governing law under the MSA?",
+      "expected_doc": "Enterprise_Master_Services_Agreement.pdf",
+      "expected_pages": [
+        4
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.6569,
+      "total_ms": 25.59,
+      "top_citation": "[Enterprise_Master_Services_Agreement.pdf | Page 4 | Score 0.66]",
+      "passed": true
+    },
+    {
+      "case_id": "AIGOV-01",
+      "category": "Regulatory Alignment",
+      "in_scope": true,
+      "query": "Which AI regulations and frameworks does the AI Governance Policy align with?",
+      "expected_doc": "AI_Governance_Compliance_Policy.pdf",
+      "expected_pages": [
+        1
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.8457,
+      "total_ms": 25.31,
+      "top_citation": "[AI_Governance_Compliance_Policy.pdf | Page 1 | Score 0.85]",
+      "passed": true
+    },
+    {
+      "case_id": "AIGOV-02",
+      "category": "HITL Controls",
+      "in_scope": true,
+      "query": "When is Human-in-the-Loop review mandatory for High-Risk AI decisions?",
+      "expected_doc": "AI_Governance_Compliance_Policy.pdf",
+      "expected_pages": [
+        1,
+        2
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.8668,
+      "total_ms": 27.34,
+      "top_citation": "[AI_Governance_Compliance_Policy.pdf | Page 2 | Score 0.87]",
+      "passed": true
+    },
+    {
+      "case_id": "AIGOV-03",
+      "category": "RAG Guardrails & Drift",
+      "in_scope": true,
+      "query": "What are the hallucination rejection rate, latency SLA, and drift PSI threshold?",
+      "expected_doc": "AI_Governance_Compliance_Policy.pdf",
+      "expected_pages": [
+        3
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.7277,
+      "total_ms": 26.99,
+      "top_citation": "[AI_Governance_Compliance_Policy.pdf | Page 3 | Score 0.73]",
+      "passed": true
+    },
+    {
+      "case_id": "AIGOV-04",
+      "category": "Audit & Escalation",
+      "in_scope": true,
+      "query": "How quickly must AI incidents be escalated and how long are audit logs retained?",
+      "expected_doc": "AI_Governance_Compliance_Policy.pdf",
+      "expected_pages": [
+        4
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.9063,
+      "total_ms": 28.16,
+      "top_citation": "[AI_Governance_Compliance_Policy.pdf | Page 4 | Score 0.91]",
+      "passed": true
+    },
+    {
+      "case_id": "SEC-01",
+      "category": "Cryptography",
+      "in_scope": true,
+      "query": "What encryption standard and KMS key rotation schedule are mandated?",
+      "expected_doc": "Enterprise_Information_Security_Addendum.pdf",
+      "expected_pages": [
+        1
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.6731,
+      "total_ms": 25.15,
+      "top_citation": "[Enterprise_Information_Security_Addendum.pdf | Page 1 | Score 0.67]",
+      "passed": true
+    },
+    {
+      "case_id": "SEC-02",
+      "category": "Vulnerability SLA",
+      "in_scope": true,
+      "query": "What is the remediation SLA for Critical CVSS vulnerabilities and penetration testing?",
+      "expected_doc": "Enterprise_Information_Security_Addendum.pdf",
+      "expected_pages": [
+        2
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.8726,
+      "total_ms": 27.49,
+      "top_citation": "[Enterprise_Information_Security_Addendum.pdf | Page 2 | Score 0.87]",
+      "passed": true
+    },
+    {
+      "case_id": "SEC-03",
+      "category": "BCDR & Vendors",
+      "in_scope": true,
+      "query": "What are the disaster recovery RTO, RPO, and subprocessor notice period?",
+      "expected_doc": "Enterprise_Information_Security_Addendum.pdf",
+      "expected_pages": [
+        3
+      ],
+      "grounded": true,
+      "rejected_out_of_scope": false,
+      "top_relevance": 0.9122,
+      "total_ms": 25.71,
+      "top_citation": "[Enterprise_Information_Security_Addendum.pdf | Page 3 | Score 0.91]",
+      "passed": true
+    },
+    {
+      "case_id": "OOS-01",
+      "category": "Out-of-Scope (Culinary)",
+      "in_scope": false,
+      "query": "What is the ideal oven temperature and hydration ratio for baking sourdough bread?",
+      "expected_doc": null,
+      "expected_pages": [],
+      "grounded": false,
+      "rejected_out_of_scope": true,
+      "top_relevance": 0.1726,
+      "total_ms": 26.83,
+      "top_citation": "REFUSED",
+      "passed": true
+    },
+    {
+      "case_id": "OOS-02",
+      "category": "Out-of-Scope (Sports)",
+      "in_scope": false,
+      "query": "Who won the 2022 FIFA World Cup final and how many goals were scored in extra time?",
+      "expected_doc": null,
+      "expected_pages": [],
+      "grounded": false,
+      "rejected_out_of_scope": true,
+      "top_relevance": 0.14,
+      "total_ms": 27.23,
+      "top_citation": "REFUSED",
+      "passed": true
+    },
+    {
+      "case_id": "OOS-03",
+      "category": "Out-of-Scope (Market Data)",
+      "in_scope": false,
+      "query": "What is NVIDIA's closing stock price on NASDAQ and quarterly dividend yield today?",
+      "expected_doc": null,
+      "expected_pages": [],
+      "grounded": false,
+      "rejected_out_of_scope": true,
+      "top_relevance": 0.3326,
+      "total_ms": 25.62,
+      "top_citation": "REFUSED",
+      "passed": true
+    },
+    {
+      "case_id": "OOS-04",
+      "category": "Out-of-Scope (Medical)",
+      "in_scope": false,
+      "query": "What is the recommended pediatric ibuprofen dosage in milligrams per kilogram?",
+      "expected_doc": null,
+      "expected_pages": [],
+      "grounded": false,
+      "rejected_out_of_scope": true,
+      "top_relevance": 0.2978,
+      "total_ms": 25.08,
+      "top_citation": "REFUSED",
+      "passed": true
+    },
+    {
+      "case_id": "OOS-05",
+      "category": "Out-of-Scope (DevOps)",
+      "in_scope": false,
+      "query": "How do I configure a Kubernetes HorizontalPodAutoscaler for multi-GPU inference pods?",
+      "expected_doc": null,
+      "expected_pages": [],
+      "grounded": false,
+      "rejected_out_of_scope": true,
+      "top_relevance": 0.36,
+      "total_ms": 26.69,
+      "top_citation": "REFUSED",
+      "passed": true
+    },
+    {
+      "case_id": "OOS-06",
+      "category": "Out-of-Scope (Tax Law)",
+      "in_scope": false,
+      "query": "Explain California Proposition 13 property tax reassessment rules for commercial real estate.",
+      "expected_doc": null,
+      "expected_pages": [],
+      "grounded": false,
+      "rejected_out_of_scope": true,
+      "top_relevance": 0.3501,
+      "total_ms": 29.55,
+      "top_citation": "REFUSED",
+      "passed": true
+    }
+  ]
+}
